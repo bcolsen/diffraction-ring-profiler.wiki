@@ -3,9 +3,11 @@
 ### Windows & OSX & Linux:
 
 Install the Anconda Python 3.6 Distribution:(It's big(450mb) but it's full of great science tools) 
+
 [Download Anaconda](https://www.continuum.io/downloads)
 
 Open a terminal and type:(Windows use the "Anaconda Prompt")
+
 `conda install -c newville wxpython-phoenix`
 
 On Ubuntu 16.04+:
