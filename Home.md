@@ -1,31 +1,19 @@
 ## Installation
-### Windows:
-### OSX:
-### Linux:
 
-On Ubuntu 10.10+:
+### Windows & OSX & Linux:
+
+Install the Anconda Python 3.6 Distribution:(It's big(450mb) but it's full of great science tools) 
+[Download Anaconda](https://www.continuum.io/downloads)
+
+Open a terminal and type:(Windows use the "Anaconda Prompt")
+`conda install -c newville wxpython-phoenix`
+
+On Ubuntu 16.04+:
 
 ```
-$ sudo apt-get install python python-matplotlib python-scipy python-numpy python-imaging python-wxgtk2.8
+$ sudo apt-get install python python-matplotlib python-scipy python-numpy python-imaging
+$ sudo pip install wxpython
 ```
-
-On Ubuntu 10.04(32 or 64):
-
-```
-$ sudo apt-get install python python-matplotlib python-scipy python-numpy python-imaging python-wxgtk2.8
-```
-
-As well as install these two packages:
-
-if 32 bit:
-
-https://launchpad.net/~tukss/+archive/ppa/+files/python-matplotlib-data_1.0.1-1%7Etux1%7Etux1lucid1_all.deb
-https://launchpad.net/~tukss/+archive/ppa/+files/python-matplotlib_1.0.1-1%7Etux1%7Etux1lucid1_i386.deb
-
-if 64 bit:
-
-https://launchpad.net/~tukss/+archive/ppa/+files/python-matplotlib-data_1.0.1-1%7Etux1%7Etux1lucid1_all.deb
-https://launchpad.net/~tukss/+archive/ppa/+files/python-matplotlib_1.0.1-1%7Etux1%7Etux1lucid1_amd64.deb
 
 To Run:
 
