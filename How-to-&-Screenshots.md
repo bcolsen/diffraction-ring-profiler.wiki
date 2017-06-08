@@ -8,20 +8,20 @@
 |:---|:-------|:----------|
 |Home Button|[[images/home.png]]|Returns to the initial zoom|
 |Back Button|[[images/back.png]]|Returns to the previous zoom|
-|Forward Button|![http://wiki.diffraction-ring-profiler.googlecode.com/hg/images/forward.png](http://wiki.diffraction-ring-profiler.googlecode.com/hg/images/forward.png)|Returns to the next zoom|
-|Pan Tool|![http://wiki.diffraction-ring-profiler.googlecode.com/hg/images/pan.png](http://wiki.diffraction-ring-profiler.googlecode.com/hg/images/pan.png)|Left-click and drag pans the pattern/Right-click and drag zooms the pattern|
-|Zoom Tool|![http://wiki.diffraction-ring-profiler.googlecode.com/hg/images/zoom.png](http://wiki.diffraction-ring-profiler.googlecode.com/hg/images/zoom.png)|Left-click and drag makes zoom-in box/Right-click and drag makes zoom-out box|
-|Configure subplots Button|![http://wiki.diffraction-ring-profiler.googlecode.com/hg/images/subplot.png](http://wiki.diffraction-ring-profiler.googlecode.com/hg/images/subplot.png)|Adjust the space on the outside of the figure axes Button|
-|Save|![http://wiki.diffraction-ring-profiler.googlecode.com/hg/images/save.png](http://wiki.diffraction-ring-profiler.googlecode.com/hg/images/save.png)|Saves the figure(.pdf(vector) and .png(raster) work well, .emf doesn't work)|
+|Forward Button|[[images/forward.png]]|Returns to the next zoom|
+|Pan Tool|[[images/pan.png]]|Left-click and drag pans the pattern/Right-click and drag zooms the pattern|
+|Zoom Tool|[[images/zoom.png]]|Left-click and drag makes zoom-in box/Right-click and drag makes zoom-out box|
+|Configure subplots Button|[[images/subplot.png]]|Adjust the space on the outside of the figure axes Button|
+|Save|[[images/save.png]]|Saves the figure(.pdf(vector) and .png(raster) work well, .emf doesn't work)|
 
 ### Main Screen Toolbar ###
 
 |Name|Location|Description|
 |:---|:-------|:----------|
-|Mark Rings Tool|![http://wiki.diffraction-ring-profiler.googlecode.com/hg/images/circle.png](http://wiki.diffraction-ring-profiler.googlecode.com/hg/images/circle.png)|Click 3-ponts on a ring to measure the d-spacing and mark the center|
-|Mark Spots Tool|![http://wiki.diffraction-ring-profiler.googlecode.com/hg/images/points.png](http://wiki.diffraction-ring-profiler.googlecode.com/hg/images/points.png)|Click 2-points to measure the distance in d-space|
-|Profile Button|![http://wiki.diffraction-ring-profiler.googlecode.com/hg/images/profile.png](http://wiki.diffraction-ring-profiler.googlecode.com/hg/images/profile.png)|Opens the profile screen with the calculated pattern profile|
-|Undo Button|![http://wiki.diffraction-ring-profiler.googlecode.com/hg/images/undo.png](http://wiki.diffraction-ring-profiler.googlecode.com/hg/images/undo.png)|Removes marks made on the figure one by one|
+|Mark Rings Tool|[[images/circle.png]]|Click 3-ponts on a ring to measure the d-spacing and mark the center|
+|Mark Spots Tool|[[images/points.png]]|Click 2-points to measure the distance in d-space|
+|Profile Button|[[images/profile.png]]|Opens the profile screen with the calculated pattern profile|
+|Undo Button|[[images/undo.png]]|Removes marks made on the figure one by one|
 
 ### Main Screen Menu ###
 
@@ -40,15 +40,15 @@
 
 Open a TEM ring pattern using Pattern -> Open. Almost any image file or .dm3 file is compatible. Use the Zoom tool to make the rings larger:
 
-![http://wiki.diffraction-ring-profiler.googlecode.com/hg/images/screen02.png](http://wiki.diffraction-ring-profiler.googlecode.com/hg/images/screen02.png)
+[[images/screen02.png]]
 
 Use the Mark Rings tool and click 3 points on a ring to mark it.  You must mark at least one ring to make a profile or calibrate your detector.  The gamma slider at the bottom can help when marking dim rings:
 
-![http://wiki.diffraction-ring-profiler.googlecode.com/hg/images/screen03.png](http://wiki.diffraction-ring-profiler.googlecode.com/hg/images/screen03.png)
+[[images/screen03.png]]
 
 Set your accelerating voltage, camera length and resolution of your TEM in the Edit -> Preferences dialogue.  If you don't know your resolution of your detector, Mark a few rings and open the Tools -> Calibration dialogue. Input the known d-spacings(the defaults are for gold) for the rings you marked and click calibrate and then close the dialogue:
 
-![http://wiki.diffraction-ring-profiler.googlecode.com/hg/images/screen04.png](http://wiki.diffraction-ring-profiler.googlecode.com/hg/images/screen04.png)
+[[images/screen04.png]]
 
 Click the Profile button or select Tools -> Profile to get the profile of the ring pattern in the Profile Screen:
 
@@ -58,15 +58,14 @@ Click the Profile button or select Tools -> Profile to get the profile of the ri
 
 ## Profile Screen ##
 
-![http://wiki.diffraction-ring-profiler.googlecode.com/hg/images/screen05.png](http://wiki.diffraction-ring-profiler.googlecode.com/hg/images/screen05.png)
-
+[[images/screen05.png]]
 ### Profile Screen Toolbar ###
 
 |Name|Location|Description|
 |:---|:-------|:----------|
-|Label Peaks Tool|![http://wiki.diffraction-ring-profiler.googlecode.com/hg/images/circle.png](http://wiki.diffraction-ring-profiler.googlecode.com/hg/images/circle.png)|Click on a peak to mark and measure the maxima|
-|Clear Profiles Button|![http://wiki.diffraction-ring-profiler.googlecode.com/hg/images/points.png](http://wiki.diffraction-ring-profiler.googlecode.com/hg/images/points.png)|Clears the profile visualizations and peak labels|
-|Undo Button|![http://wiki.diffraction-ring-profiler.googlecode.com/hg/images/profile.png](http://wiki.diffraction-ring-profiler.googlecode.com/hg/images/profile.png)|Goes back to the previous profile|
+|Label Peaks Tool|[[images/circle.png]]|Click on a peak to mark and measure the maxima|
+|Clear Profiles Button|[[images/points.png]]|Clears the profile visualizations and peak labels|
+|Undo Button|[[images/profile.png]]|Goes back to the previous profile|
 
 ### Profile Screen Menu ###
 
@@ -91,42 +90,42 @@ Click the Profile button or select Tools -> Profile to get the profile of the ri
 
 Use the Tools -> Recenter(Sharpen Peaks) tool to refine the center of the rings by finding the center where the peak at your first marked ring is the sharpest:
 
-![http://wiki.diffraction-ring-profiler.googlecode.com/hg/images/screen06.png](http://wiki.diffraction-ring-profiler.googlecode.com/hg/images/screen06.png)
+[[images/screen06.png]]
 
 Use the visualization to confirm the result(the thick black line is the sharpest) and then clear the visualization by clicking the Clear Profiles button:
 
-![http://wiki.diffraction-ring-profiler.googlecode.com/hg/images/screen07.png](http://wiki.diffraction-ring-profiler.googlecode.com/hg/images/screen07.png)
+[[images/screen07.png]]
 
 Use Tools -> Polar Pattern to make a linearized ring pattern and an interpolated profile(use clear profiles to remove previous profiles):
 
-![http://wiki.diffraction-ring-profiler.googlecode.com/hg/images/screen08.png](http://wiki.diffraction-ring-profiler.googlecode.com/hg/images/screen08.png)
+[[images/screen08.png]]
 
 Select Tools -> Background Subtract and click 5-points on the main beam falloff (try picking three points near the beam and 2 on the tail) to fit a curve and subtract it from the profile(use clear profiles to remove previous profiles):
 
-![http://wiki.diffraction-ring-profiler.googlecode.com/hg/images/screen09.png](http://wiki.diffraction-ring-profiler.googlecode.com/hg/images/screen09.png)
+[[images/screen09.png]]
 
 Open the Profile Preferences dialogue by selecting Edit -> Profiles Preferences. Set the Scattering Vector Limit to 1.2 to change the x scale maximum of the graph (latex rendering only from source):
 
-![http://wiki.diffraction-ring-profiler.googlecode.com/hg/images/screen10.png](http://wiki.diffraction-ring-profiler.googlecode.com/hg/images/screen10.png)
+[[images/screen10.png]]
 
 Open the included GDIS peak simulation au\_peak.txt by selecting Profile -> Open GDIS Simulation.  The GDIS must be set to electron and wavelength of 0.5 without peak broadening:
 
-![http://wiki.diffraction-ring-profiler.googlecode.com/hg/images/screen11.png](http://wiki.diffraction-ring-profiler.googlecode.com/hg/images/screen11.png)
+[[images/screen11.png]]
 
 Open the Simulation Label dialogue by selecting Edit -> Simulation Label.  You can have up to 3 peak simulations.
 
-![http://wiki.diffraction-ring-profiler.googlecode.com/hg/images/screen12.png](http://wiki.diffraction-ring-profiler.googlecode.com/hg/images/screen12.png)
+[[images/screen12.png]]
 
 The labels are displayed on the simulations:
 
-![http://wiki.diffraction-ring-profiler.googlecode.com/hg/images/screen13.png](http://wiki.diffraction-ring-profiler.googlecode.com/hg/images/screen13.png)
+[[images/screen13.png]]
 
 Open the included GDIS profile simulation au\_pro.txt by selecting Profile -> Open GDIS Profile Sim.  The GDIS must be set to electron and wavelength of 0.5 with peak broadening around 0.6:
 
-![http://wiki.diffraction-ring-profiler.googlecode.com/hg/images/screen14.png](http://wiki.diffraction-ring-profiler.googlecode.com/hg/images/screen14.png)
+[[images/screen14.png]]
 
 Make a Ring Figure with Tools -> Make a Ring Figure.  If you subtracted you background from your profile, the background will be subtracted from your original pattern.  Drag the labels to reposition:
 
-![http://wiki.diffraction-ring-profiler.googlecode.com/hg/images/screen15.png](http://wiki.diffraction-ring-profiler.googlecode.com/hg/images/screen15.png)
+[[images/screen15.png]]
 
-![http://wiki.diffraction-ring-profiler.googlecode.com/hg/images/screen16.png](http://wiki.diffraction-ring-profiler.googlecode.com/hg/images/screen16.png)
+[[images/screen16.png]]
