@@ -1,15 +1,13 @@
-# How to & Screenshots #
+## The Main Screen(Pattern Display) ##
 
-## The Main Screen(Pattern Diplay) ##
-
-![http://wiki.diffraction-ring-profiler.googlecode.com/hg/images/screen01.png](http://wiki.diffraction-ring-profiler.googlecode.com/hg/images/screen01.png)
+[[images/screen01.png|alt=Main Screen]]
 
 ### Basic Toolbar ###
 
 |Name|Location|Description|
 |:---|:-------|:----------|
-|Home Button|![http://wiki.diffraction-ring-profiler.googlecode.com/hg/images/home.png](http://wiki.diffraction-ring-profiler.googlecode.com/hg/images/home.png)|Returns to the initial zoom|
-|Back Button|![http://wiki.diffraction-ring-profiler.googlecode.com/hg/images/back.png](http://wiki.diffraction-ring-profiler.googlecode.com/hg/images/back.png)|Returns to the previous zoom|
+|Home Button|[[images/home.png]]|Returns to the initial zoom|
+|Back Button|[[images/back.png]]|Returns to the previous zoom|
 |Forward Button|![http://wiki.diffraction-ring-profiler.googlecode.com/hg/images/forward.png](http://wiki.diffraction-ring-profiler.googlecode.com/hg/images/forward.png)|Returns to the next zoom|
 |Pan Tool|![http://wiki.diffraction-ring-profiler.googlecode.com/hg/images/pan.png](http://wiki.diffraction-ring-profiler.googlecode.com/hg/images/pan.png)|Left-click and drag pans the pattern/Right-click and drag zooms the pattern|
 |Zoom Tool|![http://wiki.diffraction-ring-profiler.googlecode.com/hg/images/zoom.png](http://wiki.diffraction-ring-profiler.googlecode.com/hg/images/zoom.png)|Left-click and drag makes zoom-in box/Right-click and drag makes zoom-out box|
@@ -38,7 +36,7 @@
 |Help -> About|Show the About box|
 
 
-### Main Screen Howto ###
+### Main Screen How-to ###
 
 Open a TEM ring pattern using Pattern -> Open. Almost any image file or .dm3 file is compatible. Use the Zoom tool to make the rings larger:
 
@@ -74,16 +72,16 @@ Click the Profile button or select Tools -> Profile to get the profile of the ri
 
 |Location|Description|
 |:-------|:----------|
-|Profile -> Import GDIS Simulation|Overlays a GDIS powder diffraction simulation with a wavlength of 0.5 and U,V,W set to 0.  This makes shows peak centers and intensities|
-|Profile -> Import GDIS Profile Sim|Overlays a GDIS powder diffraction simulation with a wavlength of 0.5, U,V,W set to 0.8 and pseudo-viogt mixing to 0.8.  This makes shows a profile simulation that has broadening.|
-|Profile -> Import DM Simulation|Overlays a Desktop Microscopist ring simulation on the current profile.  The simulation is in the form of a .tiff screenshot of the program with the camera length set to 400cm & 200kV accelerating voltage|
+|Profile -> Import GDIS Simulation|Overlays a GDIS powder diffraction simulation with a wavelength of 0.5 and U,V,W set to 0.  This makes shows peak centers and intensities|
+|Profile -> Import GDIS Profile Sim|Overlays a GDIS powder diffraction simulation with a wavelength of 0.5, U,V,W set to 0.8 and pseudo-viogt mixing to 0.8.  This makes shows a profile simulation that has broadening.|
+|Profile -> Import DM Simulation|Overlays a Desktop Microscopist ring simulation on the current profile.  The simulation is in the form of a .tiff screen-shot of the program with the camera length set to 400cm & 200kV accelerating voltage|
 |Edit -> Undo Profile|Goes back to the previous profile|
-|Edit -> Simulation Labels|A dialogue that allows the peaks to be labelled with hkl indexes.  It also set the colour as well as the legend label and relative intensity. You can have up to 3 peak simulations|
+|Edit -> Simulation Labels|A dialogue that allows the peaks to be labeled with hkl indexes.  It also set the colour as well as the legend label and relative intensity. You can have up to 3 peak simulations|
 |Edit -> Profile Preferences|A dialogue to change the scatting vector limit(x-max) and Polar Pattern background image preferences|
 |Edit -> Clear Profiles|Clears the profile visualizations and peak labels|
 |Edit -> Remove Simulation|Removes the last peak simulation|
 |Tools -> Background Subtract|Fits a 3-points point power law to the main beam falloff by selecting 3-point that lie on the falloff.  The fit curve is then subtracted from the profile.  The background subtraction is lost when subsequently performing a polar pattern or recenter|
-|Tools -> Recenter(Shapen Peaks)|This tool to refines the center of the ring pattern by finding the center where the peak at your first marked ring(on the main screen) is the sharpest.  Polar pattern must be redone after recentering the pattern.|
+|Tools -> Recenter(Sharpen Peaks)|This tool to refines the center of the ring pattern by finding the center where the peak at your first marked ring(on the main screen) is the sharpest.  Polar pattern must be redone after re-centering the pattern.|
 |Tools -> Polar Pattern|Makes an interpolated polar transformed image of the ring pattern resulting in straight vertical lines.  A new profile is made based on the average of that image.|
 |Tools -> Beam Stop Correction|Implements polar pattern profile that has outliers removed. This is designed to remove the affect of the beam stop on the intensity|
 |Tools -> Remove Spots|Implements polar pattern with the median instead of the mean.  This removes single crystal peaks from the profile.|
