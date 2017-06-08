@@ -6,7 +6,7 @@ Install the Anconda Python 3.6 Distribution:(It's big(450mb) but it's full of gr
 
 [Download Anaconda](https://www.continuum.io/downloads)
 
-Open a terminal and type:(Windows use the "Anaconda Prompt")
+Open a terminal(Windows use the "Anaconda Prompt") and type:
 
 `conda install -c newville wxpython-phoenix`
 
