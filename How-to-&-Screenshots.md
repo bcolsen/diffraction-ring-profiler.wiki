@@ -71,9 +71,9 @@ Click the Profile button or select Tools -> Profile to get the profile of the ri
 
 |Location|Description|
 |:-------|:----------|
+|Profile -> Import Crystal File(CIF)|Uses [cctbx](http://cci.lbl.gov/cctbx_build/) to open a .cif file and simulate the peaks and profile of the crystal diffraction|
 |Profile -> Import GDIS Simulation|Overlays a GDIS powder diffraction simulation with a wavelength of 0.5 and U,V,W set to 0.  This makes shows peak centers and intensities|
 |Profile -> Import GDIS Profile Sim|Overlays a GDIS powder diffraction simulation with a wavelength of 0.5, U,V,W set to 0.8 and pseudo-viogt mixing to 0.8.  This makes shows a profile simulation that has broadening.|
-|Profile -> Import DM Simulation|Overlays a Desktop Microscopist ring simulation on the current profile.  The simulation is in the form of a .tiff screen-shot of the program with the camera length set to 400cm & 200kV accelerating voltage|
 |Edit -> Undo Profile|Goes back to the previous profile|
 |Edit -> Simulation Labels|A dialogue that allows the peaks to be labeled with hkl indexes.  It also set the colour as well as the legend label and relative intensity. You can have up to 3 peak simulations|
 |Edit -> Profile Preferences|A dialogue to change the scatting vector limit(x-max) and Polar Pattern background image preferences|
