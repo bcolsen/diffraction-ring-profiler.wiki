@@ -4,7 +4,7 @@
 
 1. Download the latest executable from:
 
-https://github.com/bcolsen/diffraction-ring-profiler/releases
+   https://github.com/bcolsen/diffraction-ring-profiler/releases
 
 2. Double click
 
