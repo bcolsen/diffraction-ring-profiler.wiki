@@ -17,7 +17,7 @@
 2. Open a terminal(Windows use the "Anaconda Prompt") and type:
 
    ```
-   conda install -c conda-forge wxpython`
+   conda install -c conda-forge wxpython
    ```
 
 3. Download the latest source from:
